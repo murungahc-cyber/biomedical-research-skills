@@ -1,12 +1,12 @@
-# What is MedSkillAudit?
+# What is BioMedSkillAudit?
 
 MedSkillAudit is a domain-specific audit framework for medical research agent skills. 
 
-## How does MedSkillAudit Work?
+## How does BioMedSkillAudit Work?
 
 ### Veto Gates
 
-To enforce strict quality control, MedSkillAudit is designed with two layers of veto mechanisms. Any failure in these checks may lead to immediate rejection of a skill.
+To enforce strict quality control, BioMedSkillAudit is designed with two layers of veto mechanisms. Any failure in these checks may lead to immediate rejection of a skill.
 
 #### Skill ​Veto
 
@@ -56,7 +56,7 @@ For skill testing, the AI automatically generates inputs. The number of inputs i
 
 ### Final Score
 
-Skills passing both veto gates received a final quality score. The MedSkillAudit uses a two-stage scoring system: static evaluation (design quality, accounting for 40%) and dynamic evaluation (runtime performance, accounting for 60%). The final overall score is derived by combining both.
+Skills passing both veto gates received a final quality score. The BioMedSkillAudit uses a two-stage scoring system: static evaluation (design quality, accounting for 40%) and dynamic evaluation (runtime performance, accounting for 60%). The final overall score is derived by combining both.
 
 * Static (40%)
 * Dynamic (60%)
